@@ -28,7 +28,7 @@ conda install name_of_the_package
 ```
  conda install numpy
 ```
-To use Numpy library in our program all you need to do in to import it.
+To use Numpy library in our program all you need to do is to import it.
 
 ```
 import numpy as np
