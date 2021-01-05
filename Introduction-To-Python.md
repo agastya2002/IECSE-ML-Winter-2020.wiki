@@ -57,6 +57,7 @@ For the more adventurous of the lot,
  - ### Windows Users
 Visit the link below for detailed instructions:
 [https://realpython.com/installing-python/#windows](https://realpython.com/installing-python/#windows)
+Install 64-bit version
 
  - ### Linux Users
 Visit the link below for detailed instructions:
