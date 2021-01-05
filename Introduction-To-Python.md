@@ -42,11 +42,10 @@ For a hassle free experience, we recommend using **Google Colab**:
 The above link provides a short tutorial, introducing you to the interface.
 
 **Note:**
-You guys might also come across Jupyter Notebooks using Anaconda python - a flavor of python. 
+You guys might also come across Jupyter Notebooks - a flavor of python. 
 Those who already have it pre-installed and are comfortable using it may continue doing so. There is no such restriction. Any difficulties you can contact your mentors.
-Here are the links for installing Anaconda Python and jupyter notebooks:
+Here are the links for installing jupyter notebooks:
 [https://jupyter.org/install](https://jupyter.org/install)
-[https://www.anaconda.com/distribution/](https://www.anaconda.com/distribution/)
 
 Jupyter Tutorial:
 [https://www.dataquest.io/blog/jupyter-notebook-tutorial/](https://www.dataquest.io/blog/jupyter-notebook-tutorial/)
@@ -58,7 +57,9 @@ For the more adventurous of the lot,
 Visit the link below for detailed instructions:
 [https://realpython.com/installing-python/#windows](https://realpython.com/installing-python/#windows)
 
-Install 3.6 to 3.8. 64-bit version.
+Install 3.6 to 3.8. 64-bit version installer.
+### NOTE
+Remember to click ADD TO PATH during installation.
 
  - ### Linux Users
 Visit the link below for detailed instructions:
