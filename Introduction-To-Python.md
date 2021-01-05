@@ -124,6 +124,8 @@ Here are links that explain how to install python packages and libraries:
 You may also use pip to install packages.
 
 Here is the link for the same:
+
 [Windows](https://www.w3schools.com/python/python_pip.asp)
+
 [Mac](https://www.shellhacks.com/python-install-pip-mac-ubuntu-centos/)
 
