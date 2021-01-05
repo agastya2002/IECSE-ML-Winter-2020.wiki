@@ -122,7 +122,8 @@ Here are links that explain how to install python packages and libraries:
  [https://medium.com/@GalarnykMichael/how-to-install-and-use-homebrew-80eeb55f73e9](https://medium.com/@GalarnykMichael/how-to-install-and-use-homebrew-80eeb55f73e9)
 #### Note: 
 You may also use pip to install packages.
+
 Here is the link for the same:
-Windows: [https://www.w3schools.com/python/python_pip.asp]
-Mac:[https://www.shellhacks.com/python-install-pip-mac-ubuntu-centos/](https://www.shellhacks.com/python-install-pip-mac-ubuntu-centos/)
+[Windows](https://www.w3schools.com/python/python_pip.asp)
+[Mac](https://www.shellhacks.com/python-install-pip-mac-ubuntu-centos/)
 
