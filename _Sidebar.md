@@ -2,6 +2,7 @@
 
 ### Week 1
 
+* [Git Setup](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Git-Setup)
 * [Intro to Git](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Introduction-To-Git)
 * [Intro to Python](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Introduction-To-Python)
 * [Basic Commands in Python](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Basic-Commands-in-Python)
