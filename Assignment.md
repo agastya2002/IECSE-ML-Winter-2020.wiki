@@ -1,4 +1,5 @@
 # Assignments Week 1
+### Deadline 16 Jan 2021
 # Assignment 1 - Basic Python
 ## Important
 Before you turn this problem in, make sure everything runs as expected. First, **restart the kernel** (in the menubar, select Kernel -> Restart) and then **run all cells** (in the menubar, select Cell -> Run All).
@@ -476,12 +477,12 @@ print("Sample Tests passed", '\U0001F44D')
 
 
 # Assignment 3
-Plot the data given in the dataset, the link to which you shall find [here](https://github.com/agastya2002/IECSE-ML-Winter-2020/blob/main/Week-1/Sample.csv). Your plot should look something like [this](https://github.com/agastya2002/IECSE-ML-Winter-2020/blob/main/Week-1/Plot.png). Push your code and also upload a screenshot of the plot on your branch.
+Plot the data given in the dataset, the link to which you shall find [here](https://github.com/agastya2002/wp2020temp/blob/main/Week%201/Sample1.csv). Your plot should look something like [this](https://github.com/agastya2002/wp2020temp/blob/main/Week%201/Plot1.png). Push your code and also upload a screenshot of the plot on your branch.
 # Assignment 4
-**Week 1** of the course **Machine Learning by Andrew Ng on Coursera**, including all the quizzes. You will find the link to the course [here](https://www.coursera.org/learn/machine-learning).
+Watch this video by Andrew Ng to get a clear understanding of what machine learning is. You will find the link to the video [here](https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=1).
 
 # Note
-Solutions to assignment questions should be uploaded on the repo on your own branch. **Do not push them to master.**
+Solutions to assignment questions should be uploaded on the repo on your own branch. **Do not push them to main.**
 
 # Reference:
 1. https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471

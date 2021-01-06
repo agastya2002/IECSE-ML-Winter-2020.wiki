@@ -4,9 +4,9 @@ Welcome to the IECSE Machine Learning Winter Project 2020! This is a great chanc
 
 This is quite an intense winter project and will require dedication and hard work. Don't be dishearted if you don't understand a topic. You can always contact one of your mentors or just post the doubt on the ML Winter Project group. Also, Google is your Anna. Make sure you try your best to understand the topic on your own first by googling it and looking up resources. This will not only make your concepts stronger but also help later on as most of the skills you'll be acquiring in the coming years, will be self-taught.
 
-Trust us, if you complete this project and clear your doubts, you'll be way ahead of the crowd.
 
 Best of luck!
+
 _IECSE ML Team_
 
 ## FAQ
@@ -17,8 +17,7 @@ The project is divided into 4 weeks of content. Each week you will be learning n
 
 Every week the table of contents will be updated with links to the new content. Make sure you follow the order in which it's given. We also have a few tasks/ mini-projects planned for you, the code of which you will have to push to this repo once done.
 
-So you will be doing this course called **Machine Learning by Andrew Ng** on **Coursera**, which you
-shall find [here](https://www.coursera.org/learn/machine-learning). Each week you will have to finish a particular section of that course, which will be mentioned in the Assignment Section.
+So every week you'll be introduced to new topics and will be given enough resources(video and textual) to learn. After you're clear with the concepts you will have to complete an assignment using the starter code provided and submit it through Github.
 
 ### 2. I've finished the week before time, Now what?
 
@@ -42,4 +41,4 @@ Don't worry if you don't know what these things are till now. You'll get detaile
 YES.
 Don't worry, the amount of python shown to you in the first week is about all the python you need. If we feel that we need to add a bit more, we will and inform you about it. Apart from that, it's highly recommended that you look up a bit of python on your own too!
 
-You can start by setting up Git. Click [here](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Git-Setup) to know more.
+You can start by familiarising yourself with Git. Click [here](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Introduction-To-Git) to know more.
