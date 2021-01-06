@@ -1,4 +1,5 @@
 ### [Home](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki)
+### [CheatSheet](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/cheatsheet)
 
 ### Week 1
 
