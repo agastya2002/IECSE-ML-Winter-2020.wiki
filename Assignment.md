@@ -469,7 +469,7 @@ Plot the data given in the dataset, the link to which you shall find [here](http
 # Assignment 4
 Watch this video by Andrew Ng to get a clear understanding of what machine learning is. You will find the link to the video [here](https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=1).
 
-# Note
+# Note for WC
 Solutions to assignment questions should be uploaded on the repo on your own branch. **Do not push them to main.**
 
 # Reference:
