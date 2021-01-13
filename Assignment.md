@@ -1,5 +1,5 @@
 # Assignments Week 1
-### Deadline 16 Jan 2021
+### Deadline 18 Jan 2021
 # Assignment 1 - Basic Python
 ## Important
 Before you turn this problem in, make sure everything runs as expected. First, **restart the kernel** (in the menubar, select Kernel -> Restart) and then **run all cells** (in the menubar, select Cell -> Run All).
