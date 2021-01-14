@@ -225,10 +225,16 @@ print(df.isna().sum()) #Gives a count of null values
 print('') 
 print(df.dropna(thresh=2))# Only car2 row is dropped
 print('')
-print(df['Miles Per Gallon'].fillna(df['Miles Per Gallon'].mean())) # You can give custom methods also to fill missing values
+df['Miles Per Gallon'] = df['Miles Per Gallon'].fillna(df['Miles Per Gallon'].mean()) # You can give custom methods also to fill missing values
+print(df)  
 ```
 Output:
 ```
+          Cars  Horsepower  Miles Per Gallon
+car1      G 90       365.0              20.0
+car2   S Class         NaN               NaN
+car3        A8       335.0               NaN
+car4  7 Series       535.0              20.0
        Cars  Horsepower  Miles Per Gallon
 car1  False       False             False
 car2  False        True              True
@@ -240,16 +246,16 @@ Horsepower          1
 Miles Per Gallon    2
 dtype: int64
 
-          Cars  Horsepower Miles Per Gallon
-car1      G 90       365.0               20
-car3        A8       335.0             None
-car4  7 Series       535.0               20
+          Cars  Horsepower  Miles Per Gallon
+car1      G 90       365.0              20.0
+car3        A8       335.0               NaN
+car4  7 Series       535.0              20.0
 
-car1    20.0
-car2    20.0
-car3    20.0
-car4    20.0
-Name: Miles Per Gallon, dtype: float64
+          Cars  Horsepower  Miles Per Gallon
+car1      G 90       365.0              20.0
+car2   S Class         NaN              20.0
+car3        A8       335.0              20.0
+car4  7 Series       535.0              20.0
 ```
 
 ## Other Functions
