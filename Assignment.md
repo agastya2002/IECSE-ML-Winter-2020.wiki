@@ -465,7 +465,7 @@ print("Sample Tests passed", '\U0001F44D')
 
 
 # Assignment 3
-Plot the data given in the dataset, the link to which you shall find [here](https://github.com/agastya2002/wp2020temp/blob/main/Week%201/Sample1.csv). Your plot should look something like [this](https://github.com/agastya2002/wp2020temp/blob/main/Week%201/Plot1.png). Push your code and also upload a screenshot of the plot on your branch.
+Plot the data given in the dataset, the link to which you shall find [here](https://github.com/agastya2002/wp2020temp/blob/main/Week%201/Sample1.csv). Your plot should look something like [this](https://github.com/agastya2002/IECSE-ML-Winter-2020/blob/main/Week-1/Plot.png). Push your code and also upload a screenshot of the plot on your branch.
 # Assignment 4
 Watch this video by Andrew Ng to get a clear understanding of what machine learning is. You will find the link to the video [here](https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=1).
 
