@@ -219,6 +219,8 @@ cars = ["G 90", "S Class", "A8", "7 Series"]
 hp = np.array([365, np.NaN,335, 535]) # NaN is not exactly the same as None, but it will be considered as null
 mpg = np.array([20, None, None, 20])
 df = pd.DataFrame(data={'Cars' : cars, 'Horsepower' : hp, 'Miles Per Gallon' : mpg}, index=['car1', 'car2', 'car3', 'car4'])
+print(df)
+print('')
 print(df.isna())
 print('')
 print(df.isna().sum()) #Gives a count of null values
@@ -235,6 +237,7 @@ car1      G 90       365.0              20.0
 car2   S Class         NaN               NaN
 car3        A8       335.0               NaN
 car4  7 Series       535.0              20.0
+
        Cars  Horsepower  Miles Per Gallon
 car1  False       False             False
 car2  False        True              True
