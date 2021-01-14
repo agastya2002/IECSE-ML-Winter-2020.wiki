@@ -217,7 +217,7 @@ Often you'll find datasets with missing values. It's always good practice to che
 # Making a dataframe with missing values
 cars = ["G 90", "S Class", "A8", "7 Series"]
 hp = np.array([365, np.NaN,335, 535]) # NaN is not exactly the same as None, but it will be considered as null
-mpg = np.array([20, None, None, 20])
+mpg = np.array([20, np.NaN, np.NaN 20])
 df = pd.DataFrame(data={'Cars' : cars, 'Horsepower' : hp, 'Miles Per Gallon' : mpg}, index=['car1', 'car2', 'car3', 'car4'])
 print(df)
 print('')
