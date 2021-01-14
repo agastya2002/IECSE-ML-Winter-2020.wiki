@@ -194,15 +194,15 @@ print(df['Horsepower'].apply(lambda x : 1.1*x + 5)) # Read up about lambda funct
 Output:
 
 ```
-          Cars  Horsepower Miles Per Gallon
-car2   S Class         612               23
-car4  7 Series         535               20
-car1      G 90         365               20
-car3        A8         335             None
+          Cars  Horsepower  Miles Per Gallon
+car2   S Class         612                23
+car3        A8         335                22
+car4  7 Series         535                20
+car1      G 90         365                20
 car2    678.2
+car3    373.5
 car4    593.5
 car1    406.5
-car3    373.5
 Name: Horsepower, dtype: float64
 ```
 ## Dealing with missing values  
