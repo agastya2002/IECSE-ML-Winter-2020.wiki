@@ -197,7 +197,7 @@ assert(slice([1, 4, 6, 'x', 9, 0], 2, 10)) == [6, 'x', 9, 0]
 ## 8
 Given a list l, index i and element elem, return a new list with elem at index i <br>
 Eg., l = [1, 3, 9, 8, 7]; <br>
-insert_element(l, 1, 3) --> [1, 3, 9, 1, 8, 7]
+insert_element(l, 1, 3) --> [1, 3, 3, 9, 8, 7]
 
 
 ```python
