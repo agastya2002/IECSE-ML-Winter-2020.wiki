@@ -1,5 +1,5 @@
 # Assignments Week 1
-### Deadline 16 Jan 2021
+### Deadline 18 Jan 2021
 # Assignment 1 - Basic Python
 ## Important
 Before you turn this problem in, make sure everything runs as expected. First, **restart the kernel** (in the menubar, select Kernel -> Restart) and then **run all cells** (in the menubar, select Cell -> Run All).
@@ -197,7 +197,7 @@ assert(slice([1, 4, 6, 'x', 9, 0], 2, 10)) == [6, 'x', 9, 0]
 ## 8
 Given a list l, index i and element elem, return a new list with elem at index i <br>
 Eg., l = [1, 3, 9, 8, 7]; <br>
-insert_element(l, 1, 3) --> [1, 3, 9, 1, 8, 7]
+insert_element(l, 1, 3) --> [1, 3, 3, 9, 8, 7]
 
 
 ```python
@@ -342,20 +342,8 @@ def inv(arr):
     Given an array arr (square matrix), find its inverse
     """
     # YOUR CODE HERE
-    if(arr.shape[0]==arr.shape[1]):
-      i=np.eye(arr.shape[0])
-      return np.linalg.inv(arr)
+    
 ```
-
-
-```python
-print(inv(np.array([[6, 1, 1], [4, -2, 5], [2, 8, 7]])))
-```
-
-    [[ 0.17647059 -0.00326797 -0.02287582]
-     [ 0.05882353 -0.13071895  0.08496732]
-     [-0.11764706  0.1503268   0.05228758]]
-
 
 
 ```python
@@ -477,11 +465,11 @@ print("Sample Tests passed", '\U0001F44D')
 
 
 # Assignment 3
-Plot the data given in the dataset, the link to which you shall find [here](https://github.com/agastya2002/wp2020temp/blob/main/Week%201/Sample1.csv). Your plot should look something like [this](https://github.com/agastya2002/wp2020temp/blob/main/Week%201/Plot1.png). Push your code and also upload a screenshot of the plot on your branch.
+Plot the data given in the dataset, the link to which you shall find [here](https://github.com/agastya2002/IECSE-ML-Winter-2020/blob/main/Week-1/Sample.csv). Your plot should look something like [this](https://github.com/agastya2002/IECSE-ML-Winter-2020/blob/main/Week-1/Plot.png). Push your code and also upload a screenshot of the plot on your branch.
 # Assignment 4
 Watch this video by Andrew Ng to get a clear understanding of what machine learning is. You will find the link to the video [here](https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=1).
 
-# Note
+# Note for WC
 Solutions to assignment questions should be uploaded on the repo on your own branch. **Do not push them to main.**
 
 # Reference:

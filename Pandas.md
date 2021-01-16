@@ -194,15 +194,15 @@ print(df['Horsepower'].apply(lambda x : 1.1*x + 5)) # Read up about lambda funct
 Output:
 
 ```
-          Cars  Horsepower Miles Per Gallon
-car2   S Class         612               23
-car4  7 Series         535               20
-car1      G 90         365               20
-car3        A8         335             None
+          Cars  Horsepower  Miles Per Gallon
+car2   S Class         612                23
+car3        A8         335                22
+car4  7 Series         535                20
+car1      G 90         365                20
 car2    678.2
+car3    373.5
 car4    593.5
 car1    406.5
-car3    373.5
 Name: Horsepower, dtype: float64
 ```
 ## Dealing with missing values  
@@ -217,18 +217,27 @@ Often you'll find datasets with missing values. It's always good practice to che
 # Making a dataframe with missing values
 cars = ["G 90", "S Class", "A8", "7 Series"]
 hp = np.array([365, np.NaN,335, 535]) # NaN is not exactly the same as None, but it will be considered as null
-mpg = np.array([20, None, None, 20])
+mpg = np.array([20, np.NaN, np.NaN 20])
 df = pd.DataFrame(data={'Cars' : cars, 'Horsepower' : hp, 'Miles Per Gallon' : mpg}, index=['car1', 'car2', 'car3', 'car4'])
+print(df)
+print('')
 print(df.isna())
 print('')
 print(df.isna().sum()) #Gives a count of null values
 print('') 
 print(df.dropna(thresh=2))# Only car2 row is dropped
 print('')
-print(df['Miles Per Gallon'].fillna(df['Miles Per Gallon'].mean())) # You can give custom methods also to fill missing values
+df['Miles Per Gallon'] = df['Miles Per Gallon'].fillna(df['Miles Per Gallon'].mean()) # You can give custom methods also to fill missing values
+print(df)  
 ```
 Output:
 ```
+          Cars  Horsepower  Miles Per Gallon
+car1      G 90       365.0              20.0
+car2   S Class         NaN               NaN
+car3        A8       335.0               NaN
+car4  7 Series       535.0              20.0
+
        Cars  Horsepower  Miles Per Gallon
 car1  False       False             False
 car2  False        True              True
@@ -240,16 +249,16 @@ Horsepower          1
 Miles Per Gallon    2
 dtype: int64
 
-          Cars  Horsepower Miles Per Gallon
-car1      G 90       365.0               20
-car3        A8       335.0             None
-car4  7 Series       535.0               20
+          Cars  Horsepower  Miles Per Gallon
+car1      G 90       365.0              20.0
+car3        A8       335.0               NaN
+car4  7 Series       535.0              20.0
 
-car1    20.0
-car2    20.0
-car3    20.0
-car4    20.0
-Name: Miles Per Gallon, dtype: float64
+          Cars  Horsepower  Miles Per Gallon
+car1      G 90       365.0              20.0
+car2   S Class         NaN              20.0
+car3        A8       335.0              20.0
+car4  7 Series       535.0              20.0
 ```
 
 ## Other Functions

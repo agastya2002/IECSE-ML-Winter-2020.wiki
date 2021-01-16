@@ -78,7 +78,7 @@ Sets the email you want attached to your commit transactions:
 
 Enables helpful colorisation of the command line output:
 
-  ```$ git config --global color ui.auto ``` 
+  ```$ git config --global color.ui.auto ``` 
 
 ## Make Changes
 #### Review edits and craft a commit transaction
