@@ -29,10 +29,10 @@ The second graph represents the model being just right, neither suffering from h
 
 ## Examples
 ###### Underfitting
-https://github.com/agastya2002/wp2020temp/blob/main/Week%202/Under_f.ipynb
+https://github.com/agastya2002/IECSE-ML-Winter-2020/blob/main/Week%202/Under_f.ipynb
 
 ###### Overfitting
-https://github.com/agastya2002/wp2020temp/blob/main/Week%202/Over_f.ipynb
+https://github.com/agastya2002/IECSE-ML-Winter-2020/blob/main/Week%202/Over_f.ipynb
 
 ## Reference
 - https://medium.com/greyatom/what-is-underfitting-and-overfitting-in-machine-learning-and-how-to-deal-with-it-6803a989c76
