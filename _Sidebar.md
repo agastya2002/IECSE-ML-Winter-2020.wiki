@@ -11,3 +11,9 @@
 * [Numpy](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Numpy)
 * [Matplotlib](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Matplotlib)
 * [Assignment](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Assignment)
+
+### Week 2
+
+* [Regression](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Regression)
+* [Overfitting and Underfitting](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Overfitting-and-Underfitting)
+* [Assignment](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Assignment:-Week-2)
