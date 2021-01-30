@@ -9,6 +9,6 @@ In this assignment, we ask you to build a predictive model that answers the ques
 
 Here is the link to datasets and starter code
 
-[Titanic Dataset and Starter Code](https://github.com/agastya2002/wp2020temp/tree/main/Week%203/Logistic%20Regression%20Assignment)
+[Titanic Dataset and Starter Code](https://github.com/agastya2002/IECSE-ML-Winter-2020/tree/main/Week%203/Logistic%20Regression%20Assignment)
 
 **NOTE:** To have a good grip on Logistic Regression we recommend that you watch the 3rd [video](https://www.youtube.com/watch?v=het9HFqo1TQ&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=3) by Andrew Ng 
