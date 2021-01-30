@@ -17,3 +17,10 @@
 * [Regression](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Regression)
 * [Overfitting and Underfitting](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Overfitting-and-Underfitting)
 * [Assignment](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Assignment:-Week-2)
+
+### Week 3
+
+* [Logistic Regression Theory](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Logistic-Regression-Theory)
+* [Logistic Regression Model](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Logistic-Regression-Model)
+* [Model Python Notebook](https://github.com/agastya2002/IECSE-ML-Winter-2020/tree/main/Week%203/Logistic%20Regression%20Model)
+* [Assignment](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Logistic-Regression-Assignment)
