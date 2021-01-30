@@ -8,7 +8,7 @@ In this week, you will be introduced to **Linear Regression** and **Polynomial R
 
 **Polynomial regression** attempts to model the relationship between the independent variable and dependent variables by fitting a polynomial to the observed data.
 
-The theory on both of these Algorithms is given in this [video](https://www.youtube.com/watch?v=4b4MUYve_U8&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=2&t=3308s) by Andrew Ng.
+The theory on both of these Algorithms is given in this [video](https://youtu.be/4b4MUYve_U8?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU) by Andrew Ng.
 
 Also, at the end, you will be required to implement  Linear Regression from scratch. The following link will help you with that-
 https://medium.com/we-are-orb/multivariate-linear-regression-in-python-without-scikit-learn-7091b1d45905
