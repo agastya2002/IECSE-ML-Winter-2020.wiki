@@ -57,7 +57,7 @@ When we look at the hyper-plane in original input space it looks like a circle:â
 ![github-help](https://user-images.githubusercontent.com/43319565/71443757-dbefdf00-2732-11ea-85e5-a4f9d771fb66.png)
 
 
-You can find the implementation [here](https://github.com/agastya2002/wp2020temp/blob/main/Week%204/SVM.ipynb)
+You can find the implementation [here](https://github.com/agastya2002/IECSE-ML-Winter-2020/blob/main/Week%204/SVM.ipynb)
 
 
 ## References:
