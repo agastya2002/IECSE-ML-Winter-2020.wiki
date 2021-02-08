@@ -29,6 +29,6 @@
 
 * [K Nearest Neighbours](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/K-Nearest-Neighbours)
 * [Support Vector Machines](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Support-Vector-Machines)
-* [Decision Trees](https://github.com/agastya2002/IECSE-ML-Winter-202/wiki/Decision-Trees)
+* [Decision Trees](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Decision-Trees)
 * [Assignment](https://github.com/agastya2002/IECSE-ML-Winter-202/wiki/Assignment---Week-4)
 * [Activation Functions(Bonus)](https://github.com/agastya2002/IECSE-ML-Winter-202/wiki/Activation-Functions)
