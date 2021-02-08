@@ -59,8 +59,6 @@ So the main question arises. Which question to ask first, or in other words, whi
 ## Creating Decision Trees with Sci-kit Learn
 Unlike Linear and Logistic Regression, we will not be implementing Decision trees from scratch. We will be using Sci-kit learn library in Python, which provides an in-built function for Decision Trees.
 
-An example implementation can be found [here](https://github.com/agastya2002/wp2020temp/blob/main/Week%204/CarBrandClassification.ipynb).
-
 ### Further Learning
 We have covered briefly, the concept behind Decision Trees, and have provided an implementation to help you. However, we strongly recommend you to study these topics in depth, before applying them on your own. 
 
