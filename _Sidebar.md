@@ -24,3 +24,11 @@
 * [Logistic Regression Model](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Logistic-Regression-Model)
 * [Model Python Notebook](https://github.com/agastya2002/IECSE-ML-Winter-2020/tree/main/Week%203/Logistic%20Regression%20Model)
 * [Assignment](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Logistic-Regression-Assignment)
+
+### Week 4
+
+* [K Nearest Neighbours](https://github.com/agastya2002/IECSE-ML-Winter-202/wiki/K-Nearest-Neighbours)
+* [Support Vector Machines](https://github.com/agastya2002/IECSE-ML-Winter-202/wiki/Support-Vector-Machines)
+* [Decision Trees](https://github.com/agastya2002/IECSE-ML-Winter-202/wiki/Decision-Trees)
+* [Assignment](https://github.com/agastya2002/IECSE-ML-Winter-202/wiki/Assignment---Week-4)
+* [Activation Functions(Bonus)](https://github.com/agastya2002/IECSE-ML-Winter-202/wiki/Activation-Functions)
