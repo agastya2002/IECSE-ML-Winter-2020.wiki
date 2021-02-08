@@ -45,7 +45,7 @@ This dataset contains information about used cars listed on www.cardekho.com Thi
 
 Your goal is to use linear regression to determine the selling price of the cars, using the algorithms that you have learned - **Linear Regression, KNN** and **SVM** and again list down the accuracies obtained using each model in your source code. This will help you gain intuition as to which algorithm will be more suitable for regression problems!
 
-Here is the [Starter Code](https://github.com/agastya2002/wp2020temp/blob/main/Week%204/CarBrandClassificationStarter.ipynb)
+Here is the [Starter Code](https://github.com/agastya2002/IECSE-ML-Winter-2020/blob/main/Week%204/CarBrandClassificationStarter.ipynb)
 
 ### Note
 You may use scikit-learn to implement above algorithms
