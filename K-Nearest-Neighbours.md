@@ -44,7 +44,7 @@ Calculate the distance between test data and each row of training data. Here we
 5. Return the predicted class
 
 
-You can find the implementation [here](https://github.com/agastya2002/wp2020temp/blob/main/Week%204/Knn_sklearn.ipynb)
+You can find the implementation [here](https://github.com/agastya2002/IECSE-ML-Winter-2020/blob/main/Week%204/Knn_sklearn.ipynb)
 
 
 
